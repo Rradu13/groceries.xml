@@ -1,0 +1,26 @@
+<groceries>
+    <grocery>
+        <name>Milk</name>
+        <perishable>YES</perishable>
+        <price>8.5</price>
+        <expirationDate>2026-01-10</expirationDate>
+    </grocery>
+    <grocery>
+        <name>Rice</name>
+        <perishable>NO</perishable>
+        <price>12.0</price>
+        <expirationDate>2027-06-01</expirationDate>
+    </grocery>
+    <grocery>
+        <name>Apples</name>
+        <perishable>YES</perishable>
+        <price>15.0</price>
+        <expirationDate>2025-12-30</expirationDate>
+    </grocery>
+    <grocery>
+        <name>Soap</name>
+        <perishable>NO</perishable>
+        <price>10.0</price>
+        <expirationDate>2028-01-01</expirationDate>
+    </grocery>
+</groceries>
